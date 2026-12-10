@@ -14,6 +14,8 @@ Vagrant.configure("2") do |config|
   # boxes at https://vagrantcloud.com/search.
   config.vm.box = "erickills/testbed"
   config.vm.box_version = "2"
+  config.vm.box_url = "https://erickills.github.io/vagrant-testbed/metadata.json"
+
 
   # Disable automatic box update checking. If you disable this, then
   # boxes will only be checked for updates when the user runs
