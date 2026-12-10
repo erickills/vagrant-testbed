@@ -16,7 +16,7 @@ A generic Alpine Linux 3.8 box with Docker set up as a personal testing environm
 Point Vagrant to the hosted `metadata.json` manifest on GitHub Pages (which downloads `vagrant.box` from GitHub Releases):
 
 ```bash
-vagrant box add [https://erickills.github.io/vagrant-testbed/metadata.json](https://erickills.github.io/vagrant-testbed/metadata.json)
+vagrant box add https://erickills.github.io/vagrant-testbed/metadata.json
 vagrant init
 vagrant up
 ```
