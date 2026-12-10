@@ -1,0 +1,27 @@
+{
+  "name": "erickills/testbed",
+  "versions": [
+    {
+      "version": "1",
+      "providers": [
+        {
+          "name": "virtualbox",
+          "url": "https://github.com/erickills/vagrant-testbed/releases/download/v2.0.0/vagrant.box",
+          "architecture": "unknown",
+          "checksum_type": "NONE"
+        }
+      ]
+    },
+    {
+      "version": "2",
+      "providers": [
+        {
+          "name": "virtualbox",
+          "url": "https://github.com/erickills/vagrant-testbed/releases/download/v2.0.0/vagrant.box",
+          "architecture": "unknown",
+          "checksum_type": "NONE"
+        }
+      ]
+    }
+  ]
+}
