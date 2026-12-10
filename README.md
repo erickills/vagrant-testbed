@@ -1,25 +1,32 @@
 # vagrant-testbed V2
-![LICENSE](https://img.shields.io/github/license/erickills/vagrant-testbed?style=for-the-badge)
-![SIZE](https://img.shields.io/github/repo-size/erickills/vagrant-testbed?style=for-the-badge)
 
-Just a generic alpine linux 38 with docker
+![License](https://img.shields.io/badge/license-MIT-green)
 
-My personal dummy testing environment for many purposes.
+A generic Alpine Linux 3.8 box with Docker set up as a personal testing environment.
 
-Requirements:
-1. Virtualbox
+> **Important Notice (HCP Vagrant Retirement):** HashiCorp is retiring the HCP Vagrant registry (formerly Vagrant Cloud) on **December 31, 2026**. Old HCP Vagrant / Vagrant Cloud links will no longer serve hosted boxes after that date. This repository now serves `metadata.json` via GitHub Pages and hosts `vagrant.box` as a GitHub Release asset.
+
+## Requirements
+
+1. VirtualBox
 2. Vagrant
 
-then clone this repo.
+## Quick Start
 
-(old) optionally you can get and initiate vagrant box directly from:
-> https://app.vagrantup.com/erickills/boxes/testbed/versions/2
+Point Vagrant to the hosted `metadata.json` manifest on GitHub Pages (which downloads `vagrant.box` from GitHub Releases):
 
-box migrated on this link:
->
-https://portal.cloud.hashicorp.com/vagrant/discover/erickills/testbed
-
-or
+```bash
+vagrant box add [https://erickills.github.io/vagrant-testbed/metadata.json](https://erickills.github.io/vagrant-testbed/metadata.json)
+vagrant init
+vagrant up
 ```
-vagrant init erickills/testbed \
-  --box-version 2
+
+Or set config.vm.box_url directly in your Vagrantfile:
+
+```
+Vagrant.configure("2") do |config|
+  config.vm.box = "erickills/testbed"
+  config.vm.box_url = "https://erickills.github.io/vagrant-testbed/metadata.json"
+end
+
+```
